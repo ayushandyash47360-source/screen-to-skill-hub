@@ -1,0 +1,12 @@
+Run these commands:
+
+npm install
+npm run dev
+
+Gemini chatbot functions:
+- skillsBot()
+- pythonBot()
+- blenderBot()
+
+File:
+src/lib/geminiChatbots.ts
